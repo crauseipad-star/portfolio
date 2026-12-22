@@ -147,6 +147,17 @@ details.tbl td,details.tbl th{padding:4px 8px;border-bottom:1px solid var(--line
 .author ul{margin:10px 0 16px;padding-left:18px}
 .author li{margin-bottom:6px}
 .case{background:var(--accent-soft);border-radius:12px;padding:12px 14px;margin:0 0 16px;font-size:15px}
+.stats.four{grid-template-columns:repeat(4,1fr);margin-top:14px}
+@media (max-width:900px){.stats.four{grid-template-columns:1fr 1fr}}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:14px}
+.sk{padding:18px 20px}
+.sk h3{font-size:17px;margin-bottom:10px}
+.edu{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.edu span{background:#f6f7f5;border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:14px}
+.quote{margin-top:14px;padding:22px 26px;font-size:22px;font-weight:800;letter-spacing:-.01em;color:var(--accent-ink);border-left:5px solid var(--accent)}
+.quote span{display:block;font-size:13px;font-weight:600;color:var(--ink-2);margin-top:6px;letter-spacing:0}
+@media (max-width:900px){.skills{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){.skills{grid-template-columns:1fr}}
 footer{padding:40px 0 60px;color:var(--ink-2);font-size:13px}
 /* dialog */
 dialog{border:none;border-radius:18px;padding:0;max-width:640px;width:calc(100% - 32px);box-shadow:0 20px 60px rgba(0,0,0,.25)}
@@ -183,7 +194,7 @@ dialog::backdrop{background:rgba(17,20,18,.45)}
 <header class="top"><div class="wrap">
   <a class="brand" href="#">Площадки <span>2027</span> · ИБА</a>
   <nav class="links">
-    <a href="#why">Зачем</a><a href="#venues">Площадки</a><a href="#choice">Выбор</a><a href="#kit">Спикер-кит</a><a href="#plan">План</a><a href="#author">Об авторе</a>
+    <a href="#why">Зачем</a><a href="#venues">Площадки</a><a href="#choice">Выбор</a><a href="#kit">Спикер-кит</a><a href="#plan">План</a><a href="#author">Кто сделал</a>
   </nav>
 </div></header>
 
@@ -300,24 +311,55 @@ dialog::backdrop{background:rgba(17,20,18,.45)}
 </section>
 
 <section id="author">
-  <h2>Кто сделал это тестовое</h2>
+  <h2>Кто это сделал</h2>
   <div class="card author">
     <img src="../assets/avatar.jpg" alt="Исаак Хан">
     <div>
-      <h3>Исаак Хан, маркетолог по контенту</h3>
-      <p class="note" style="margin:0">Алматы, работаю удалённо</p>
-      <ul>
-        <li><b>Аналитика.</b> Выгрузил 497 постов канала скриптом на Python и построил график охвата выше.</li>
-        <li><b>Лендинги.</b> Эту страницу собрал на Claude Code, это ваш стек. Портфолио и лендинг для AI-агентства сделаны так же.</li>
-        <li><b>Партнёрства.</b> Десять писем организаторам, готовых к отправке.</li>
-        <li><b>Контент.</b> Около трёх лет в монтаже и SMM: рилс снимаю и монтирую сам, Premiere Pro и CapCut.</li>
-      </ul>
-      <p style="margin:0 0 12px"><b>С первой недели возьму на себя:</b> заявки на эти площадки и переписку с организаторами, посадочную страницу под каждое выступление и нарезку записей в рилс, чтобы одно выступление работало месяц.</p>
-      <p class="case">Последний проект: доставка правильного питания в Алматы. На новый аккаунт бренда, которому 8 лет, за первую неделю без рекламы пришло 14 заявок и 120 человек из целевой аудитории.</p>
-      <div class="btns">
-        <a class="btn" href="../" target="_blank" rel="noopener">Портфолио</a>
-        <a class="btn ghost" href="https://t.me/re7ce" target="_blank" rel="noopener">Написать в Telegram</a>
-      </div>
+      <h3>Исаак Хан, SMM-специалист и видеомонтажёр</h3>
+      <p class="note" style="margin:0 0 12px">Алматы, работает удалённо</p>
+      <p style="margin:0 0 4px;font-size:17px">Это тестовое Исаак сделал сам вместе со своими ИИ-помощниками: выгрузил данные канала, проверил больше 40 мероприятий, собрал эту страницу и написал десять писем. Так он и работает: берёт задачу и отдаёт её готовой.</p>
+    </div>
+  </div>
+
+  <div class="stats four">
+    <div class="stat"><b>14</b><span>заявок за первую неделю без рекламы на новом аккаунте бренда</span></div>
+    <div class="stat"><b>120</b><span>человек из целевой аудитории за ту же неделю</span></div>
+    <div class="stat"><b>806</b><span>роликов конкурентов разобрал перед стартом проекта</span></div>
+    <div class="stat"><b>10+</b><span>разборов Instagram для бизнеса</span></div>
+  </div>
+
+  <div class="skills">
+    <div class="card sk"><h3>Контент целиком</h3><ul class="pros"><li>Стратегия и контент-планы</li><li>Сценарии Reels</li><li>Съёмка и монтаж</li><li>Упаковка профиля</li></ul></div>
+    <div class="card sk"><h3>Монтаж с 2023 года</h3><ul class="pros"><li>Reels, Shorts, YouTube</li><li>Нарезки подкастов, промо</li><li>Моушн, субтитры, звук</li><li>Premiere Pro и CapCut</li></ul></div>
+    <div class="card sk"><h3>Разборы аккаунтов</h3><ul class="pros"><li>Статистика роликов через Apify</li><li>Почему просмотры не дают заявок</li><li>План, что снимать дальше</li><li>Двое владельцев после разбора пошли на созвон</li></ul></div>
+    <div class="card sk"><h3>Лендинги на Claude Code</h3><ul class="pros"><li>Эта страница</li><li>Сайт-портфолио</li><li>Лендинг для AI-агентства</li></ul></div>
+    <div class="card sk"><h3>ИИ и автоматизация</h3><ul class="pros"><li>Claude Code, n8n, Make, Python</li><li>Бот квалификации лидов на 13 вопросов</li><li>Бот, который круглосуточно передаёт заявки из WhatsApp в Telegram</li></ul></div>
+    <div class="card sk"><h3>Опыт</h3><ul class="pros"><li>SMM-специалист в штате, доставка правильного питания, 2026</li><li>Фриланс SMM: контент-планы и сценарии для экспертов</li><li>Фриланс-монтаж с 2023</li></ul></div>
+  </div>
+
+  <div class="card" style="padding:20px 22px;margin-top:14px">
+    <span class="lab">Учился</span>
+    <div class="edu">
+      <span><b>Grind University</b>, digital и контент-маркетинг, 2025</span>
+      <span><b>Виктор Кураликов</b>, динамичный и анимационный монтаж, 2024</span>
+      <span><b>Ната Анарбаева</b>, «Система контента» и «Принцип виральности»</span>
+      <span><b>Артём Синаторов</b>, Reels, блог и продажи</span>
+      <span><b>Виктория Ложникова</b>, «Контент Ниндзя»</span>
+      <span><b>Рашадов</b>, курс для рилсмейкеров</span>
+      <span><b>LISTOPADOV VIDEO</b>, школа монтажа, 2023</span>
+      <span>Креативный контент-маркетинг</span>
+    </div>
+  </div>
+
+  <div class="quote card">«Ты прям по полочкам разложил»<span>владелец бизнеса о разборе аккаунта, после разбора договорились о созвоне</span></div>
+
+  <div class="card" style="padding:20px 22px;margin-top:14px">
+    <span class="lab">С первой недели в ИБА</span>
+    <ul class="pros"><li>Заявки на эти площадки и переписка с организаторами</li><li>Посадочная страница под каждое выступление</li><li>Нарезка записей выступлений в рилс, чтобы одно выступление работало месяц</li></ul>
+    <div class="btns" style="margin-top:16px">
+      <a class="btn" href="../" target="_blank" rel="noopener">Портфолио</a>
+      <a class="btn ghost" href="../resume.pdf" target="_blank" rel="noopener">Резюме PDF</a>
+      <a class="btn ghost" href="https://t.me/re7ce" target="_blank" rel="noopener">Написать в Telegram</a>
     </div>
   </div>
 </section>
